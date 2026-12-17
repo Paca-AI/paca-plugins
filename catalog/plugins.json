@@ -38,13 +38,13 @@
       "name": "com.paca.github",
       "display_name": "GitHub Integration",
       "description": "GitHub provider for Paca's Git integration: GitHub App or personal access token connections, repository access, credentials and webhooks.",
-      "version": "0.5.0",
+      "version": "0.5.1",
       "avatar_url": "https://raw.githubusercontent.com/Paca-AI/paca-plugins/master/assets/github.png",
       "repository_url": "https://github.com/Paca-AI/paca-plugin-github",
       "artifacts": {
-        "backend_tar_gz_url": "https://github.com/Paca-AI/paca-plugin-github/releases/download/v0.5.0/github-backend-wasm.tar.gz",
-        "migrations_tar_gz_url": "https://github.com/Paca-AI/paca-plugin-github/releases/download/v0.5.0/github-migrations.tar.gz",
-        "manifest_tar_gz_url": "https://github.com/Paca-AI/paca-plugin-github/releases/download/v0.5.0/github-plugin-manifest.tar.gz"
+        "backend_tar_gz_url": "https://github.com/Paca-AI/paca-plugin-github/releases/download/v0.5.1/github-backend-wasm.tar.gz",
+        "migrations_tar_gz_url": "https://github.com/Paca-AI/paca-plugin-github/releases/download/v0.5.1/github-migrations.tar.gz",
+        "manifest_tar_gz_url": "https://github.com/Paca-AI/paca-plugin-github/releases/download/v0.5.1/github-plugin-manifest.tar.gz"
       }
     },
     {
