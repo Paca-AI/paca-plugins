@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "https://github.com/Paca-AI/paca-plugins",
-  "generated_at": "2026-11-03T00:00:00Z",
+  "generated_at": "2026-12-23T00:00:00Z",
   "plugins": [
     {
       "name": "com.paca.checklist",
@@ -58,6 +58,32 @@
         "backend_tar_gz_url": "https://github.com/Paca-AI/paca-plugin-gitlab/releases/download/v0.1.0/gitlab-backend-wasm.tar.gz",
         "migrations_tar_gz_url": "https://github.com/Paca-AI/paca-plugin-gitlab/releases/download/v0.1.0/gitlab-migrations.tar.gz",
         "manifest_tar_gz_url": "https://github.com/Paca-AI/paca-plugin-gitlab/releases/download/v0.1.0/gitlab-plugin-manifest.tar.gz"
+      }
+    },
+    {
+      "name": "com.paca.gitea",
+      "display_name": "Gitea / Forgejo",
+      "description": "Gitea and Forgejo provider for Paca's Git integration: access-token identities, repository access, credentials and webhooks. Works with self-hosted instances and Codeberg.",
+      "version": "0.1.0",
+      "avatar_url": "https://raw.githubusercontent.com/Paca-AI/paca-plugins/master/assets/gitea.png",
+      "repository_url": "https://github.com/Paca-AI/paca-plugin-gitea",
+      "artifacts": {
+        "backend_tar_gz_url": "https://github.com/Paca-AI/paca-plugin-gitea/releases/download/v0.1.0/gitea-backend-wasm.tar.gz",
+        "migrations_tar_gz_url": "https://github.com/Paca-AI/paca-plugin-gitea/releases/download/v0.1.0/gitea-migrations.tar.gz",
+        "manifest_tar_gz_url": "https://github.com/Paca-AI/paca-plugin-gitea/releases/download/v0.1.0/gitea-plugin-manifest.tar.gz"
+      }
+    },
+    {
+      "name": "com.paca.bitbucket",
+      "display_name": "Bitbucket Cloud",
+      "description": "Bitbucket Cloud provider for Paca's Git integration: API-token and access-token identities, repository access, credentials and webhooks.",
+      "version": "0.1.0",
+      "avatar_url": "https://raw.githubusercontent.com/Paca-AI/paca-plugins/master/assets/bitbucket.png",
+      "repository_url": "https://github.com/Paca-AI/paca-plugin-bitbucket",
+      "artifacts": {
+        "backend_tar_gz_url": "https://github.com/Paca-AI/paca-plugin-bitbucket/releases/download/v0.1.0/bitbucket-backend-wasm.tar.gz",
+        "migrations_tar_gz_url": "https://github.com/Paca-AI/paca-plugin-bitbucket/releases/download/v0.1.0/bitbucket-migrations.tar.gz",
+        "manifest_tar_gz_url": "https://github.com/Paca-AI/paca-plugin-bitbucket/releases/download/v0.1.0/bitbucket-plugin-manifest.tar.gz"
       }
     },
     {
