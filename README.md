@@ -17,6 +17,10 @@ Plugin developers publish by opening pull requests that add or update plugin ent
   - `mcp_tar_gz_url` — optional, include when your plugin's manifest declares an `mcp` section.
   - `skills_tar_gz_url` — optional, include when your plugin's manifest declares a `skills` section (see [skills-plugin-system.md](https://github.com/Paca-AI/paca/blob/master/docs/plugins/skills-plugin-system.md)).
 
+## Requested permissions
+
+If your `plugin.json` lists `ENCRYPTION_KEY` in `backend.allowedConfigKeys`, add `"requested_config_keys": ["ENCRYPTION_KEY"]` to your catalog entry so administrators see the request before installing. The downloaded `plugin.json` still decides what needs approval.
+
 ## Publish Workflow (PR-based)
 
 1. Create a plugin release in your plugin repository.
