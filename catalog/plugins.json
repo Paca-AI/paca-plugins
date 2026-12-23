@@ -38,13 +38,13 @@
       "name": "com.paca.github",
       "display_name": "GitHub Integration",
       "description": "GitHub provider for Paca's Git integration: GitHub App or personal access token connections, repository access, credentials and webhooks.",
-      "version": "0.5.1",
+      "version": "0.5.2",
       "avatar_url": "https://raw.githubusercontent.com/Paca-AI/paca-plugins/master/assets/github.png",
       "repository_url": "https://github.com/Paca-AI/paca-plugin-github",
       "artifacts": {
-        "backend_tar_gz_url": "https://github.com/Paca-AI/paca-plugin-github/releases/download/v0.5.1/github-backend-wasm.tar.gz",
-        "migrations_tar_gz_url": "https://github.com/Paca-AI/paca-plugin-github/releases/download/v0.5.1/github-migrations.tar.gz",
-        "manifest_tar_gz_url": "https://github.com/Paca-AI/paca-plugin-github/releases/download/v0.5.1/github-plugin-manifest.tar.gz"
+        "backend_tar_gz_url": "https://github.com/Paca-AI/paca-plugin-github/releases/download/v0.5.2/github-backend-wasm.tar.gz",
+        "migrations_tar_gz_url": "https://github.com/Paca-AI/paca-plugin-github/releases/download/v0.5.2/github-migrations.tar.gz",
+        "manifest_tar_gz_url": "https://github.com/Paca-AI/paca-plugin-github/releases/download/v0.5.2/github-plugin-manifest.tar.gz"
       }
     },
     {
@@ -119,30 +119,30 @@
       "name": "com.paca.smtp",
       "display_name": "SMTP Email",
       "description": "Sends transactional emails — new-account invites, task-assignment and mention notifications — over an admin-configured SMTP server.",
-      "version": "0.1.4",
+      "version": "0.1.5",
       "avatar_url": "https://raw.githubusercontent.com/Paca-AI/paca-plugins/master/assets/smtp.png",
       "repository_url": "https://github.com/Paca-AI/paca-plugin-smtp",
       "artifacts": {
-        "backend_tar_gz_url": "https://github.com/Paca-AI/paca-plugin-smtp/releases/download/v0.1.4/smtp-backend-wasm.tar.gz",
-        "frontend_tar_gz_url": "https://github.com/Paca-AI/paca-plugin-smtp/releases/download/v0.1.4/smtp-frontend-dist.tar.gz",
-        "migrations_tar_gz_url": "https://github.com/Paca-AI/paca-plugin-smtp/releases/download/v0.1.4/smtp-migrations.tar.gz",
-        "manifest_tar_gz_url": "https://github.com/Paca-AI/paca-plugin-smtp/releases/download/v0.1.4/smtp-plugin-manifest.tar.gz"
+        "backend_tar_gz_url": "https://github.com/Paca-AI/paca-plugin-smtp/releases/download/v0.1.5/smtp-backend-wasm.tar.gz",
+        "frontend_tar_gz_url": "https://github.com/Paca-AI/paca-plugin-smtp/releases/download/v0.1.5/smtp-frontend-dist.tar.gz",
+        "migrations_tar_gz_url": "https://github.com/Paca-AI/paca-plugin-smtp/releases/download/v0.1.5/smtp-migrations.tar.gz",
+        "manifest_tar_gz_url": "https://github.com/Paca-AI/paca-plugin-smtp/releases/download/v0.1.5/smtp-plugin-manifest.tar.gz"
       }
     },
     {
       "name": "com.paca.dashboard",
       "display_name": "Dashboard",
       "description": "Customizable panel-based dashboard builder (charts, tables, text) across the project dashboard page, the admin dashboard page, and a single dashboard per Integration-page view (backlog/sprint/timeline).",
-      "version": "0.4.2",
+      "version": "0.4.3",
       "avatar_url": "https://raw.githubusercontent.com/Paca-AI/paca-plugins/master/assets/dashboard.png",
       "repository_url": "https://github.com/Paca-AI/paca-plugin-dashboard",
       "artifacts": {
-        "backend_tar_gz_url": "https://github.com/Paca-AI/paca-plugin-dashboard/releases/download/v0.4.2/dashboard-backend-wasm.tar.gz",
-        "frontend_tar_gz_url": "https://github.com/Paca-AI/paca-plugin-dashboard/releases/download/v0.4.2/dashboard-frontend-dist.tar.gz",
-        "migrations_tar_gz_url": "https://github.com/Paca-AI/paca-plugin-dashboard/releases/download/v0.4.2/dashboard-migrations.tar.gz",
-        "manifest_tar_gz_url": "https://github.com/Paca-AI/paca-plugin-dashboard/releases/download/v0.4.2/dashboard-plugin-manifest.tar.gz",
-        "mcp_tar_gz_url": "https://github.com/Paca-AI/paca-plugin-dashboard/releases/download/v0.4.2/dashboard-mcp-dist.tar.gz",
-        "skills_tar_gz_url": "https://github.com/Paca-AI/paca-plugin-dashboard/releases/download/v0.4.2/dashboard-skills-bundle.tar.gz"
+        "backend_tar_gz_url": "https://github.com/Paca-AI/paca-plugin-dashboard/releases/download/v0.4.3/dashboard-backend-wasm.tar.gz",
+        "frontend_tar_gz_url": "https://github.com/Paca-AI/paca-plugin-dashboard/releases/download/v0.4.3/dashboard-frontend-dist.tar.gz",
+        "migrations_tar_gz_url": "https://github.com/Paca-AI/paca-plugin-dashboard/releases/download/v0.4.3/dashboard-migrations.tar.gz",
+        "manifest_tar_gz_url": "https://github.com/Paca-AI/paca-plugin-dashboard/releases/download/v0.4.3/dashboard-plugin-manifest.tar.gz",
+        "mcp_tar_gz_url": "https://github.com/Paca-AI/paca-plugin-dashboard/releases/download/v0.4.3/dashboard-mcp-dist.tar.gz",
+        "skills_tar_gz_url": "https://github.com/Paca-AI/paca-plugin-dashboard/releases/download/v0.4.3/dashboard-skills-bundle.tar.gz"
       }
     }
   ]
