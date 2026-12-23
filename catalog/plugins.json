@@ -144,6 +144,19 @@
         "mcp_tar_gz_url": "https://github.com/Paca-AI/paca-plugin-dashboard/releases/download/v0.4.3/dashboard-mcp-dist.tar.gz",
         "skills_tar_gz_url": "https://github.com/Paca-AI/paca-plugin-dashboard/releases/download/v0.4.3/dashboard-skills-bundle.tar.gz"
       }
+    },
+    {
+      "name": "com.paca.telegram",
+      "display_name": "Telegram",
+      "description": "Sends each user's Paca notifications, such as mentions and assignments, to their own private Telegram chat through one shared bot. Everyone chooses which ones to receive.",
+      "version": "0.1.0",
+      "repository_url": "https://github.com/robertcoroianu/paca-plugin-telegram",
+      "artifacts": {
+        "backend_tar_gz_url": "https://github.com/robertcoroianu/paca-plugin-telegram/releases/download/v0.1.0/telegram-backend-wasm.tar.gz",
+        "frontend_tar_gz_url": "https://github.com/robertcoroianu/paca-plugin-telegram/releases/download/v0.1.0/telegram-frontend-dist.tar.gz",
+        "migrations_tar_gz_url": "https://github.com/robertcoroianu/paca-plugin-telegram/releases/download/v0.1.0/telegram-migrations.tar.gz",
+        "manifest_tar_gz_url": "https://github.com/robertcoroianu/paca-plugin-telegram/releases/download/v0.1.0/telegram-plugin-manifest.tar.gz"
+      }
     }
   ]
 }
